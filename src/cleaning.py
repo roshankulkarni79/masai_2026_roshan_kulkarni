@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-
+df = pd.read_csv("data/orders.csv", keep_default_na=False, na_values=[""])
 _MISSING_COUNT_COLUMNS = [
     "distance_km",
     "prep_time_min",
