@@ -1,5 +1,7 @@
 # Part A Data Audit
 
+Cleaned row count: 11,960.
+
 Counts recorded after each `clean_orders` step.
 
 | Cleaning step | Rows | Missing cells (`distance_km`, `prep_time_min`, `rider_load`, `weather`) |

@@ -10,3 +10,13 @@
 | `help_center.json`, `golden_set.json` | 18 policy documents (`doc_id`, `text`) and 16 questions with the `expected_doc_id` that answers each. |
 | `anomaly_truth.csv` | `order_id` of the 120 orders into which an abnormal basket (25 to 39 items, INR 14,000 to 40,000) was injected. Use it only to score anomaly detectors in Part C. |
 
+## Order cleaning outputs
+
+Run `python src/cleaning.py` from the repository root to clean the 11,960 valid
+orders, assert the required data-quality checks, and create a reproducible
+80/20 split stratified by `cancelled` (seed 42). Training-derived outlier flags
+are saved with the original missing values in `data/train.csv` and
+`data/test.csv`. Training-only median and weather-mode imputations are saved
+separately in `data/train_imputed.csv` and `data/test_imputed.csv`. The script
+also writes `data/city_weather_summary.csv` and
+`data/city_late_delivery_pct.csv`, computed from joined imputed training data.
