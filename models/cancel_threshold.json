@@ -1,0 +1,8 @@
+{
+  "threshold": 0.1,
+  "selection": "minimum expected cost on training out-of-fold predicted probabilities",
+  "oof_model": "Logistic regression (default)",
+  "false_negative_cost_inr": 120,
+  "false_positive_cost_inr": 15,
+  "training_positive_rate": 0.06542642140468227
+}
