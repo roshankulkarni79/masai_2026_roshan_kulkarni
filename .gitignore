@@ -1,1 +1,4 @@
 .vscode/settings.json
+vector_store/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,34 @@
+[
+  {
+    "question": "Do you deliver to London?",
+    "scope": "near-domain"
+  },
+  {
+    "question": "Can I schedule a food delivery for next Thursday?",
+    "scope": "near-domain"
+  },
+  {
+    "question": "Which restaurants are open right now in my neighbourhood?",
+    "scope": "near-domain"
+  },
+  {
+    "question": "Can I change my order to gluten-free after the restaurant accepts it?",
+    "scope": "near-domain"
+  },
+  {
+    "question": "What is the capital of France?",
+    "scope": "far-domain"
+  },
+  {
+    "question": "How do I renew my passport?",
+    "scope": "far-domain"
+  },
+  {
+    "question": "Explain the Pythagorean theorem.",
+    "scope": "far-domain"
+  },
+  {
+    "question": "What is the current weather in Reykjavik?",
+    "scope": "far-domain"
+  }
+]
